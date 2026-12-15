@@ -41,5 +41,19 @@ These scripts were written inside `prediction-market-trading` and may import mod
 - **Mechanisms, not sentiment.** The useful content is causal explanation tied to a subject and a game state.
 - **Game attribution must be checked on RedZone.** Its audio switches between games.
 
+## Repository layout
+- `capture/`: desktop-audio recorder (`record_loop.ps1`) and live Whisper transcriber (`transcribe_live.py`). Live runs still start from `Documents\redzone_transcripts`; these are tracked copies.
+- `speakers/`: voice embeddings (`speaker_embed.py`, SpeechBrain ECAPA, CPU), per-day speaker clustering (`cluster_day.py`) and game attribution of voice clusters (`attribute.py`).
+- `reference/`: 2026 weeks 11–14 broadcast crews per game (source URLs inside) and team-name patterns.
+- `experiments/2026-11-team-style/`: Nov–Dec 2026 qualitative team and coach style analyses from RedZone and single-game transcripts.
+- `experiments/2026-12-13/`: fourth-down extraction vs ESPN play-by-play, RedZone vs single-game scheme talk, and host vs booth separation by voice. See `RESULTS.md`.
+- `pmt-base/`: the prior analysis from `prediction-market-trading` (above).
+- `data/` (ignored): ESPN pulls (`games.json` with networks and officials, play-by-play per game) and clustering outputs.
+
+## Status (2026-12-15)
+- The RedZone host is identified by voice (99% of host segments in one cluster at 98% purity; 0 of 3,945 single-game segments match). Speaker-tagged transcripts are in `E:\redzone_transcripts\<day>\transcript_speaker.txt`.
+- Dec 6 booth voices cluster into 28 speakers. For 19, the teams named and the ESPN plays happening while they speak point to the same game.
+- Next: link the same crew's voice across weeks (crews change games each week), name voices from the crew schedule, identify referees from penalty announcements.
+
 ## Data
 Audio, transcripts and embeddings are not stored in git. They live on the capture machine (`E:\redzone_transcripts\<day>\`).
