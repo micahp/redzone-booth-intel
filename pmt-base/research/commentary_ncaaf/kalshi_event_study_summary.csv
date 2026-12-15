@@ -1,0 +1,6 @@
+lag_seconds,signal_unique_segments,signal_offense_scored_segments,signal_offense_score_rate,signal_wilson_95_low,signal_wilson_95_high,state_matched_event_count,state_matched_control_segments,state_matched_control_offense_scored,mean_event_minus_past_matched_offense_score_rate,games_with_signal_events,keyword_negative_control_segments,keyword_negative_control_offense_scored
+0,8,2,0.25,0.071479212752109,0.5907245696898311,0,0,0,,COLO @ OKST;GAST @ JMU;HAW @ ASU;MISS @ VAN;TCU @ BAY,7,0
+30,9,3,0.3333333333333333,0.1205838183869109,0.6457978644196036,0,0,0,,COLO @ OKST;GAST @ JMU;HAW @ ASU;JMU @ APP;MISS @ VAN;TCU @ BAY,6,0
+60,9,3,0.3333333333333333,0.1205838183869109,0.6457978644196036,0,0,0,,COLO @ OKST;GAST @ JMU;HAW @ ASU;JMU @ APP;MISS @ VAN;TCU @ BAY,6,0
+120,9,3,0.3333333333333333,0.1205838183869109,0.6457978644196036,0,0,0,,COLO @ OKST;GAST @ JMU;HAW @ ASU;JMU @ APP;MISS @ VAN;TCU @ BAY,6,0
+300,8,1,0.125,0.02241749145005667,0.4708881822128535,1,2,1,-0.5,COLO @ OKST;GAST @ JMU;HAW @ ASU;JMU @ APP;MISS @ VAN;TCU @ BAY,5,1

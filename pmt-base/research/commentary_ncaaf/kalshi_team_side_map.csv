@@ -1,0 +1,55 @@
+commentary_game_label,market_event_ticker,kalshi_game_name,possession_team_id,mapped_side,mapping_method,votes_away,votes_home
+COLO @ OKST,KXNCAAFGAME-26OCT23COLOOKST,Colorado at Oklahoma St.,ac4a34f9-a1d1-4b82-b2a3-f349d64ac23c,home,observed,0,7
+COLO @ OKST,KXNCAAFGAME-26OCT23COLOOKST,Colorado at Oklahoma St.,fa55b6b6-4267-410f-bd09-990e08a82be2,away,observed,3,0
+ECU @ UAB,KXNCAAFGAME-26OCT15ECUUAB,East Carolina at UAB,2a8cd997-4354-46a3-b625-92ea82fb9ba0,home,observed,0,4
+ECU @ UAB,KXNCAAFGAME-26OCT15ECUUAB,East Carolina at UAB,41b7f8fa-a692-46a3-b216-653e7800ca53,away,observed,2,0
+EMU @ OHIO,KXNCAAFGAME-26OCT23EMUOHIO,Eastern Michigan at Ohio,4d2f02d9-4a24-4357-b378-f2118861c5dc,home,observed,0,3
+EMU @ OHIO,KXNCAAFGAME-26OCT23EMUOHIO,Eastern Michigan at Ohio,586a7e29-a8b0-4fcd-9ccb-6b12df0162fe,away,observed,2,0
+FSU @ LOU,KXNCAAFGAME-26OCT09FSULOU,Florida St. at Louisville,0e8ff0a5-43fa-4350-a45e-0998851bdaaa,away,observed,3,0
+FSU @ LOU,KXNCAAFGAME-26OCT09FSULOU,Florida St. at Louisville,a918cf98-b685-4bbb-9293-7a23436076d0,home,observed,0,7
+GAST @ JMU,KXNCAAFGAME-26OCT16GASTJMU,Georgia St. at James Madison,70ddf80a-3853-481a-9903-05200c42c955,home,observed,0,3
+GAST @ JMU,KXNCAAFGAME-26OCT16GASTJMU,Georgia St. at James Madison,faa5d9ae-48b0-4f85-8f2f-8dcc92fde9f3,away,observed,2,0
+HAW @ ASU,KXNCAAFGAME-26OCT10HAWASU,Hawai'i at Arizona St.,0c1080fa-b69c-48d6-b161-5694029980e8,away,observed,2,0
+HAW @ ASU,KXNCAAFGAME-26OCT10HAWASU,Hawai'i at Arizona St.,40870436-059a-4dc3-8d34-d21afe96d326,home,observed,0,5
+ILL @ MSU,KXNCAAFGAME-26OCT10ILLMSU,Illinois at Michigan St.,572cdd0f-f91f-4f48-b047-94d9b508477e,away,observed,5,0
+ILL @ MSU,KXNCAAFGAME-26OCT10ILLMSU,Illinois at Michigan St.,a1ac24c7-0d09-4f75-a0e6-f3da3c0e72d4,home,observed,0,3
+IOWA @ MINN,KXNCAAFGAME-26OCT23IOWAMINN,Iowa at Minnesota,1d27c970-07a1-4176-8eb0-b91bef710549,away,observed,2,0
+IOWA @ MINN,KXNCAAFGAME-26OCT23IOWAMINN,Iowa at Minnesota,6e968a1b-bb7b-4cfd-984d-6fe0ea2c64b4,home,observed,0,3
+ISU @ BYU,KXNCAAFGAME-26OCT09ISUBYU,Iowa St. at BYU,060a7218-e96c-4c89-ad3d-468987226942,away,observed,3,0
+ISU @ BYU,KXNCAAFGAME-26OCT09ISUBYU,Iowa St. at BYU,155b8f85-a763-46c9-a6d2-82dfea5a7cdc,home,observed,0,5
+JMU @ APP,KXNCAAFGAME-26OCT22JMUAPP,James Madison at Appalachian St.,70ddf80a-3853-481a-9903-05200c42c955,away,observed,5,0
+JMU @ APP,KXNCAAFGAME-26OCT22JMUAPP,James Madison at Appalachian St.,7d548f70-b3f7-480b-9ee9-cd6b600bbffc,home,observed,0,5
+KU @ KSU,KXNCAAFGAME-26OCT17KUKSU,Kansas at Kansas St.,89e2fc30-bf0f-42a8-884f-e0494afdeb9b,home,observed,0,5
+KU @ KSU,KXNCAAFGAME-26OCT17KUKSU,Kansas at Kansas St.,bf9c0c73-f449-49d1-a948-f0d907177168,away,observed,3,0
+KU @ UTAH,KXNCAAFGAME-26OCT10KUUTAH,Kansas at Utah,721c6368-9a6a-47f1-8fdb-302f25594b6e,home,observed,0,4
+KU @ UTAH,KXNCAAFGAME-26OCT10KUUTAH,Kansas at Utah,bf9c0c73-f449-49d1-a948-f0d907177168,away,observed,4,0
+LSU @ UK,KXNCAAFGAME-26OCT10LSUUK,LSU at Kentucky,1db5f6a2-6127-4b66-830a-10f5d8af4211,home,observed,0,4
+LSU @ UK,KXNCAAFGAME-26OCT10LSUUK,LSU at Kentucky,b3ab0e5c-0a4d-4d55-8487-d117afd0402f,away,observed,4,0
+MEM @ TULN,KXNCAAFGAME-26OCT16MEMTULN,Memphis at Tulane,32c6235b-341c-4d7b-bf83-fddd09cfaf89,away,observed,3,0
+MEM @ TULN,KXNCAAFGAME-26OCT16MEMTULN,Memphis at Tulane,677805e1-9feb-41c6-b810-9b9f4997fb9a,home,observed,0,5
+MISS @ VAN,KXNCAAFGAME-26OCT10MISSVAN,Ole Miss at Vanderbilt,9ecd9d0a-0772-409a-9715-711518f3f134,away,observed,5,0
+MISS @ VAN,KXNCAAFGAME-26OCT10MISSVAN,Ole Miss at Vanderbilt,bb63ad49-2d07-442b-a61b-37a79da6ef01,home,observed,0,1
+NAVY @ UTSA,KXNCAAFGAME-26OCT16NAVYUTSA,Navy at UTSA,1efc4e06-89bd-45ed-a580-5667af36aa02,away,observed,4,0
+NAVY @ UTSA,KXNCAAFGAME-26OCT16NAVYUTSA,Navy at UTSA,5c8ee0ed-a25e-4827-97cf-32467c77f904,home,observed,0,5
+NEV @ UTEP,KXNCAAFGAME-26OCT10NEVUTEP,Nevada at UTEP,547eaf27-448e-4498-ba41-9fb335f9e495,away,observed,6,0
+NEV @ UTEP,KXNCAAFGAME-26OCT10NEVUTEP,Nevada at UTEP,f855f22d-4762-447d-b367-40d0c8257039,home,observed,0,2
+RICE @ FAU,KXNCAAFGAME-26OCT23RICEFAU,Rice at Florida Atlantic,7a47c2bf-3d5a-4cdd-b3cc-fce07250d1cb,away,observed,3,0
+RICE @ FAU,KXNCAAFGAME-26OCT23RICEFAU,Rice at Florida Atlantic,c9866078-c81e-4d18-a093-b74ed39cfafe,home,observed,0,3
+SHSU @ LIB,KXNCAAFGAME-26OCT08SHSULIB,Sam Houston at Liberty,49f26808-9595-45ec-946d-2aa58d67b782,away,observed,1,0
+SHSU @ LIB,KXNCAAFGAME-26OCT08SHSULIB,Sam Houston at Liberty,d005a394-c6bf-49d9-b5bb-e3695e0e95b4,home,observed,0,5
+STAN @ ND,KXNCAAFGAME-26OCT10STANND,Stanford at Notre Dame,dc3f22cf-921a-423f-9d1b-ed0289cc7ee7,away,one_side_inferred_by_elimination,0,0
+STAN @ ND,KXNCAAFGAME-26OCT10STANND,Stanford at Notre Dame,e29b78dd-ca06-432f-8f2f-8d25aca47b9a,home,one_side_inferred_by_elimination,0,6
+TCU @ BAY,KXNCAAFGAME-26OCT16TCUBAY,TCU at Baylor,539dc37b-f337-4167-8d2c-c06749172f8a,away,observed,3,0
+TCU @ BAY,KXNCAAFGAME-26OCT16TCUBAY,TCU at Baylor,8ce020e8-9b57-4b59-afb5-7ad24fad3e9e,home,observed,0,1
+TTU @ CIN,KXNCAAFGAME-26OCT23TTUCIN,Texas Tech at Cincinnati,03b992e9-aa9a-461d-b54b-0ae4034a0190,home,observed,0,5
+TTU @ CIN,KXNCAAFGAME-26OCT23TTUCIN,Texas Tech at Cincinnati,8c2bb3a9-6c76-47f6-8ccb-eef514f2d166,away,observed,5,0
+UNC @ PITT,KXNCAAFGAME-26OCT10UNCPITT,North Carolina at Pittsburgh,17b70f39-2dd0-4497-a8f2-d68baff1abc2,home,observed,0,2
+UNC @ PITT,KXNCAAFGAME-26OCT10UNCPITT,North Carolina at Pittsburgh,bfe03623-0584-4761-9f36-effd5af0ef5b,away,observed,2,0
+UNM @ HAW,KXNCAAFGAME-26OCT16UNMHAW,New Mexico at Hawai'i,090e67b0-1460-4922-91f9-7f442b2eb856,away,observed,4,0
+UNM @ HAW,KXNCAAFGAME-26OCT16UNMHAW,New Mexico at Hawai'i,0c1080fa-b69c-48d6-b161-5694029980e8,home,observed,0,2
+USC @ PSU,KXNCAAFGAME-26OCT10USCPSU,USC at Penn St.,2a063f95-6320-451a-8175-1d85c9198790,home,observed,0,4
+USC @ PSU,KXNCAAFGAME-26OCT10USCPSU,USC at Penn St.,40d8752b-143f-4cec-b54c-f6b47a2ac164,away,observed,4,0
+UTSA @ TULN,KXNCAAFGAME-26OCT23UTSATULN,UTSA at Tulane,5c8ee0ed-a25e-4827-97cf-32467c77f904,away,observed,3,0
+UTSA @ TULN,KXNCAAFGAME-26OCT23UTSATULN,UTSA at Tulane,677805e1-9feb-41c6-b810-9b9f4997fb9a,home,observed,0,2
+WKU @ SHSU,KXNCAAFGAME-26OCT14WKUSHSU,Western Kentucky at Sam Houston,2eafddaf-140c-4c46-9a18-3a8a9d671964,away,observed,4,0
+WKU @ SHSU,KXNCAAFGAME-26OCT14WKUSHSU,Western Kentucky at Sam Houston,49f26808-9595-45ec-946d-2aa58d67b782,home,observed,0,1

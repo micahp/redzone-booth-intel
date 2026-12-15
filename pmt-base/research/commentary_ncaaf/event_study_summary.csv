@@ -1,0 +1,6 @@
+lag_seconds,signal_unique_drives,signal_scored_drives,signal_score_rate,signal_wilson_95_low,signal_wilson_95_high,state_matched_event_count,state_matched_control_drives_total,state_matched_control_scored_total,mean_event_minus_matched_score_rate,games_with_signal_events,random_control_unique_drives,random_control_scored_drives
+0,6,3,0.5,0.1876163064826506,0.8123836935173494,4,5,0,0.75,MD @ NEB;MRSH @ JMU;OSU @ IOWA;TEM @ USF,3,0
+30,6,3,0.5,0.1876163064826506,0.8123836935173494,4,5,0,0.75,MD @ NEB;MRSH @ JMU;OSU @ IOWA;TEM @ USF,3,0
+60,5,3,0.6,0.2307242812760128,0.882379225767352,3,4,0,0.6666666666666666,MD @ NEB;MRSH @ JMU;OSU @ IOWA;TEM @ USF,3,0
+120,5,4,0.8,0.37553462976252533,0.9637758913675698,4,5,0,0.75,MD @ NEB;MRSH @ JMU;TEM @ USF,2,0
+300,5,2,0.4,0.11762077423264783,0.769275718723987,3,7,3,-0.5555555555555555,MD @ NEB;MRSH @ JMU;TEM @ USF,3,0

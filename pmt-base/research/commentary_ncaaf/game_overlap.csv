@@ -1,0 +1,11 @@
+commentary_game_label,cfbd_game_id,cfbd_home,cfbd_away,crosswalk_validated,commentary_rows,cfbd_plays,timestamped_plays,drives,scoring_drives,complete_scoring_labels,commentary_rows_inside_cfbd_play_interval,rows_with_prior_play_within_180s,cfbd_first_wallclock,cfbd_last_wallclock
+OSU @ IOWA,401858473,Iowa,Ohio State,True,471,168,167,20,8,20,357,301,2026-10-03T19:37:36+00:00,2026-10-03T22:50:49+00:00
+MD @ NEB,401858475,Nebraska,Maryland,True,395,208,208,30,12,30,355,309,2026-10-03T20:03:18+00:00,2026-10-03T23:57:19+00:00
+MRSH @ JMU,401869962,James Madison,Marshall,True,315,193,193,25,10,25,314,278,2026-10-03T19:48:36+00:00,2026-10-03T23:29:18+00:00
+TEM @ USF,401862792,South Florida,Temple,True,254,162,161,19,6,19,250,237,2026-10-03T23:33:19+00:00,2026-10-04T02:44:20+00:00
+FLA @ MIZ,401856708,Missouri,Florida,True,5,174,174,25,11,25,5,5,2026-10-03T19:48:16+00:00,2026-10-03T23:04:45+00:00
+CAL @ UNLV,401858247,UNLV,California,True,2,201,200,33,11,33,2,2,2026-10-03T19:38:51+00:00,2026-10-04T02:02:49+00:00
+WYO @ NDSU,401864515,North Dakota State,Wyoming,True,2,166,166,23,5,23,2,0,2026-10-03T19:38:54+00:00,2026-10-03T22:46:32+00:00
+BGSU @ M-OH,401866477,Miami (OH),Bowling Green,True,11,166,164,19,9,19,11,9,2026-10-03T19:32:23+00:00,2026-10-03T22:45:06+00:00
+ODU @ GAST,401869956,Georgia State,Old Dominion,True,4,174,174,28,8,28,4,4,2026-10-03T19:29:57+00:00,2026-10-03T22:43:52+00:00
+GASO @ CCU,401869942,Coastal Carolina,Georgia Southern,True,9,180,178,24,9,24,9,9,2026-10-03T23:02:50+00:00,2026-10-04T02:32:32+00:00
