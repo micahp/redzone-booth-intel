@@ -9,7 +9,7 @@ import numpy as np, soundfile as sf, torch
 
 ap = argparse.ArgumentParser()
 ap.add_argument('day'); ap.add_argument('--from', dest='frm'); ap.add_argument('--to')
-ap.add_argument('--limit', type=int); ap.add_argument('--threads', type=int, default=1)
+ap.add_argument('--limit', type=int); ap.add_argument('--date'); ap.add_argument('--threads', type=int, default=1)
 ap.add_argument('--min-sec', type=float, default=1.0)
 a = ap.parse_args()
 torch.set_num_threads(a.threads)
@@ -20,6 +20,7 @@ model = EncoderClassifier.from_hparams(source='speechbrain/spkrec-ecapa-voxceleb
                                        run_opts={'device': 'cpu'}, local_strategy=LocalStrategy.COPY)
 day = Path(a.day); out = day / 'speaker'; out.mkdir(exist_ok=True)
 segs = [json.loads(l) for l in open(day / 'transcript.jsonl', encoding='utf-8')]
+if a.date: segs = [s for s in segs if s['start'][:10] == a.date]
 if a.frm: segs = [s for s in segs if s['start'][11:16] >= a.frm]
 if a.to: segs = [s for s in segs if s['start'][11:16] <= a.to]
 segs = [s for s in segs if (datetime.fromisoformat(s['end']) - datetime.fromisoformat(s['start'])).total_seconds() >= a.min_sec]
