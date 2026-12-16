@@ -90,9 +90,9 @@ def load(pbp_path, ftn_path, through_week):
             if is_pass:
                 A['pa'].append(tf(f.get('is_play_action'))); A['screen'].append(tf(f.get('is_screen_pass')))
                 A['qb_out'].append(tf(f.get('is_qb_out_of_pocket')))
-                if f.get('n_pass_rushers') not in ('', 'NA', None):
+                if f.get('n_pass_rushers') not in ('', 'NA', None) and float(f['n_pass_rushers']) > 0:  # 0 = not charted
                     D['blitz'].append(1.0 if float(f['n_pass_rushers']) >= 5 else 0.0)
-            if f.get('n_defense_box') not in ('', 'NA', None):
+            if f.get('n_defense_box') not in ('', 'NA', None) and float(f['n_defense_box']) > 0:  # 0 = not charted
                 D['box'].append(float(f['n_defense_box']))
     rates = {t: {m: (st.mean(v[m]) if v[m] else None) for m in METRICS} for t, v in acc.items()}
     return rates, {t: len(g) for t, g in games.items()}
