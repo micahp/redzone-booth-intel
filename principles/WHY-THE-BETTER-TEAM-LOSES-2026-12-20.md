@@ -31,6 +31,34 @@ The better team is in danger when all three line up:
 | **Opponent fit** | Is the opponent built to attack that group? |
 | **Environment** | Does the setting weaken whatever normally hides the problem? |
 
+## Halftime, same night: operation in waning moments (Steelers-Ravens tie)
+
+Source: our own capture, `E:\redzone_transcripts\2026-12-20\transcript.txt`, 20:49:01 to 20:51:26. Machine transcription, lightly corrected ("waiting moment" to "waning moment"). This is hindsight, not a pregame call.
+
+> "The deeper discussion that needs to be had about the sequence of events is not in the conservative play calling, but in the operation. The amount of time wasted in a significant moment... The lack of the display of a plan, things that you do in training camp, things that you do on Friday and Saturday in preparation for play... Their lack of organization in a waning moment, their inability to operate with fluidity."
+
+> "Those things are hashed out well before Week 15... The deeper you get into the season, man, it's like breathing. It's not a lot of discussion."
+
+His example: Pittsburgh lined up to sneak it, called timeout, then came back and sneaked it. "That speaks to what I'm talking about."
+
+**Our reading:** the pregame point was about personnel, and this one is about operation. In both, a weakness that can be hidden for most of a game is exposed in a few high-pressure moments.
+
+**Test 6, late-game operation.** By team-season, measure seconds used per snap in the last two minutes of each half while tied or trailing by one score, timeouts called before a snap, and delay or false-start penalties in that window. *Supports the idea if teams that are poor early in the season stay poor later, and do worse than expected in close games.* If it holds, model it separately from play-calling aggression.
+
+## Halftime, same night: credit the play-caller (Panthers 45, Bengals 20)
+
+Source: our own capture, 20:52:31 to 20:52:53, re-transcribed from the saved audio with names corrected. Also hindsight.
+
+> "This offensive play caller, Brad Idzik, is doing it. We can make it about Bryce Young, we can make it about Chuba Hubbard, we can make it about Tetairoa McMillan. The reality is when all of those guys are clicking, you go to the play caller. Brad Idzik is doing the job and doing it at a high level."
+
+Context: Carolina entered 7-6 and Cincinnati 9-4. Young threw for 340 yards and four touchdowns, McMillan had 171 yards and two touchdowns, and Hubbard ran for two more ([ESPN recap](https://www.espn.com/nfl/recap?gameId=401873129)). It was the "second straight game" Young had lit up, per Maria Taylor.
+
+This also supports Idzik as Carolina's play-caller. `reference/coaching-seed-2026-11-02/play-callers-2026-current-2026-12-15.csv` notes a conflict between the seed (Canales) and ESPN (Idzik).
+
+**Our reading:** when the quarterback, back and receiver all rise together, the shared cause may be the play-caller. A team rating built on season averages can lag behind that.
+
+**Test 7, everyone clicking.** Find teams whose pass and rush EPA both beat their season average for two straight games. *Supports the idea if they beat the closing spread in the next game more than teams where only one unit improved.* Adjust for opponent defense first.
+
 ## Supporting examples from Tomlin, 2026
 
 | Matchup | When | What he said | Rule |
